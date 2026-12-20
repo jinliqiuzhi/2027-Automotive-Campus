@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "from": "2026-11-20",
+  "updated": "2026-12-20",
+  "from": "2026-11-21",
   "jobs": [
     {
       "id": 1209272,
@@ -180,7 +180,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-18T19:25:50.832829"
+      "last_seen_at": "2026-12-19T19:26:02.382825"
     },
     {
       "id": 1205228,
@@ -235,7 +235,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     },
     {
       "id": 1203102,
@@ -292,7 +292,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-18T20:43:23.321663"
+      "last_seen_at": "2026-12-19T20:41:34.777040"
     },
     {
       "id": 1205691,
@@ -349,7 +349,7 @@
       ],
       "posted_at": "2026-12-10T12:08:37",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-18T21:36:20.217458"
+      "last_seen_at": "2026-12-19T21:32:33.527440"
     },
     {
       "id": 1205697,
@@ -406,7 +406,7 @@
       ],
       "posted_at": "2026-12-10T10:59:18",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-18T21:36:20.217458"
+      "last_seen_at": "2026-12-19T21:32:33.527440"
     },
     {
       "id": 1205701,
@@ -463,7 +463,7 @@
       ],
       "posted_at": "2026-12-10T10:53:43",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-18T21:37:16.731187"
+      "last_seen_at": "2026-12-19T21:32:33.527440"
     },
     {
       "id": 1203597,
@@ -520,7 +520,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1203595,
@@ -575,7 +575,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1203599,
@@ -633,7 +633,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1203598,
@@ -691,7 +691,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1201290,
@@ -749,7 +749,7 @@
       ],
       "posted_at": "2026-12-09T08:45:42",
       "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-18T21:36:20.217458"
+      "last_seen_at": "2026-12-19T21:32:33.527440"
     },
     {
       "id": 1201292,
@@ -811,7 +811,7 @@
       ],
       "posted_at": "2026-12-09T08:42:57",
       "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-18T21:36:20.217458"
+      "last_seen_at": "2026-12-19T21:32:33.527440"
     },
     {
       "id": 1201188,
@@ -870,7 +870,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-18T20:43:23.321663"
+      "last_seen_at": "2026-12-19T20:41:34.777040"
     },
     {
       "id": 1202322,
@@ -929,7 +929,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-18T19:33:10.798897"
+      "last_seen_at": "2026-12-19T19:35:08.353166"
     },
     {
       "id": 1193555,
@@ -995,7 +995,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-18T20:43:23.321663"
+      "last_seen_at": "2026-12-19T20:41:34.777040"
     },
     {
       "id": 1192724,
@@ -1052,7 +1052,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     },
     {
       "id": 1192723,
@@ -1109,7 +1109,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     },
     {
       "id": 1185181,
@@ -1172,7 +1172,7 @@
       ],
       "posted_at": "2026-12-02T04:03:32",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-18T19:33:10.798897"
+      "last_seen_at": "2026-12-19T19:35:08.353166"
     },
     {
       "id": 1185272,
@@ -1223,7 +1223,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-18T19:33:10.798897"
+      "last_seen_at": "2026-12-19T19:35:08.353166"
     },
     {
       "id": 1185263,
@@ -1284,7 +1284,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-18T19:33:10.798897"
+      "last_seen_at": "2026-12-19T19:35:08.353166"
     },
     {
       "id": 1185212,
@@ -1335,7 +1335,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-18T19:33:10.798897"
+      "last_seen_at": "2026-12-19T19:35:08.353166"
     },
     {
       "id": 1188730,
@@ -1403,7 +1403,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     },
     {
       "id": 1179022,
@@ -1464,7 +1464,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1179018,
@@ -1524,7 +1524,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1179017,
@@ -1583,7 +1583,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1179014,
@@ -1643,7 +1643,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-18T19:53:16.320408"
+      "last_seen_at": "2026-12-19T19:49:15.891514"
     },
     {
       "id": 1177417,
@@ -1695,7 +1695,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-18T20:58:23.051167"
+      "last_seen_at": "2026-12-19T20:50:58.106186"
     },
     {
       "id": 1177416,
@@ -1747,7 +1747,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-18T20:58:23.051167"
+      "last_seen_at": "2026-12-19T20:50:58.106186"
     },
     {
       "id": 1172459,
@@ -1801,7 +1801,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:54:25.048071",
-      "last_seen_at": "2026-12-18T19:23:05.367453"
+      "last_seen_at": "2026-12-19T19:23:17.491779"
     },
     {
       "id": 1171945,
@@ -1857,7 +1857,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-18T19:07:24.930812"
+      "last_seen_at": "2026-12-19T19:06:47.618137"
     },
     {
       "id": 1166804,
@@ -1911,7 +1911,7 @@
       ],
       "posted_at": "2026-11-24T09:38:20",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     },
     {
       "id": 1166805,
@@ -1972,296 +1972,7 @@
       ],
       "posted_at": "2026-11-24T09:37:57",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-18T20:56:22.557193"
-    },
-    {
-      "id": 1161666,
-      "title": "项目管理师(J11370)",
-      "company": "绿源集团控股",
-      "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=66b5ca3f-411c-4f99-a211-a6fe867a5db8",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "车身工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械设计制造及其自动化",
-        "材料成型及控制工程",
-        "车辆工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "学历专业：本科及以上学历，车辆工程、机械设计制造、材料成型等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8500,
-      "salary_max": 9500,
-      "skills": [
-        "CATIA/UG/SolidWorks等三维设计软件",
-        "车架结构强度与轻量化设计方法",
-        "车体强度/刚度/模态分析与DVP验证流程",
-        "结构问题根因分析意识"
-      ],
-      "posted_at": "2026-11-20T16:29:27",
-      "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-18T21:46:26.502203"
-    },
-    {
-      "id": 1161669,
-      "title": "能源部品工程师(J11373)",
-      "company": "绿源集团控股",
-      "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=97ab88a6-fd0d-4d0b-92df-dd87fd585c31",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "动力系统工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "车辆工程",
-        "材料类",
-        "能源动力类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历（硕士优先），电化学、材料、能源动力、电气工程、车辆工程（三电方向）等专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 13000,
-      "salary_max": 15000,
-      "skills": [
-        "锂电池电芯/BMS/PACK/充电器开发",
-        "电池包结构、电气与热管理设计（3D/2D出图）",
-        "电池充放电、续航、低温、热失控等性能与安全验证标准（DVP）"
-      ],
-      "posted_at": "2026-11-20T16:27:24",
-      "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-18T21:46:26.502203"
-    },
-    {
-      "id": 1161672,
-      "title": "总布工程师(J11376)",
-      "company": "绿源集团控股",
-      "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=abf51f17-0fe7-426b-8669-a42d00876299",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "总布置工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械设计制造及其自动化",
-        "工业设计",
-        "车辆工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "学历专业：本科及以上学历，车辆工程、机械设计、工业设计等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "CATIA/UG等三维软件",
-        "整车总布置、人机工程与装配校核方法",
-        "空间布局与干涉检查意识",
-        "总布置图纸、整车参数表与断面方案"
-      ],
-      "posted_at": "2026-11-20T16:24:35",
-      "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-18T21:46:26.502203"
-    },
-    {
-      "id": 1161681,
-      "title": "整车开发工程师(J11405)",
-      "company": "绿源集团控股",
-      "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=f2719065-beab-4f0c-b345-25388a7ab5bf",
-      "status": "open",
-      "cities": [
-        "临沂"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "临沂"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车设计",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械工程",
-        "工业设计",
-        "车辆工程"
-      ],
-      "graduation_requirement": "应届毕业生，有产品开发/整车开发相关实习经历者优先。",
-      "major_requirement": "本科及以上学历，机械工程、车辆工程、工业设计等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "三维设计软件",
-        "工程图纸阅读与绘制能力",
-        "产品开发基础流程",
-        "逻辑分析和问题解决能力"
-      ],
-      "posted_at": "2026-11-20T14:43:05",
-      "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-18T21:46:26.502203"
-    },
-    {
-      "id": 1161682,
-      "title": "工艺工程师(J11404)",
-      "company": "绿源集团控股",
-      "brand": "绿源集团控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=1c5dae21-c2ef-408b-b46d-f3b5ba3aa261",
-      "status": "open",
-      "cities": [
-        "临沂"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "临沂"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "工业工程"
-      ],
-      "graduation_requirement": "应届毕业生，有整车工艺/生产制造/装配工程相关实习经历者优先。",
-      "major_requirement": "本科及以上学历，机械工程、车辆工程、工业工程、机电一体化等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6200,
-      "salary_max": 9200,
-      "skills": [
-        "机械装配工艺基础知识",
-        "工程分析与问题解决能力",
-        "Office软件",
-        "基础的CAD图纸读图能力"
-      ],
-      "posted_at": "2026-11-20T14:42:00",
-      "first_seen_at": "2026-11-20T23:07:24.108264",
-      "last_seen_at": "2026-12-18T21:46:26.502203"
+      "last_seen_at": "2026-12-19T20:58:22.479740"
     }
   ]
 }
