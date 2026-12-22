@@ -1,7 +1,321 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1219275,
+      "title": "校招-传动系统工程师(J18104)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=3ac2c802-bd71-4b28-aea1-0a109b7fd022",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "动力系统工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类"
+      ],
+      "graduation_requirement": "校招-传动系统工程师(J18104)",
+      "major_requirement": "硕士学历及以上，机械类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "齿轮设计流程",
+        "材料选择",
+        "热处理工艺",
+        "加工工艺",
+        "加工刀具",
+        "滚刀设计",
+        "磨齿加工工艺",
+        "齿轮、轴系、轴承、壳体、润滑系统等传动部件设计",
+        "齿轮设计计算标准GB\\ISO\\DIN",
+        "齿轮设计软件及计算原理",
+        "有限元方法分析壳体强度、刚度、模态等结构设计特性要求",
+        "NVH分析流程",
+        "分析和优化能力",
+        "变速箱NVH改善成功经验",
+        "变速箱、减速器系统热平衡评估"
+      ],
+      "posted_at": "2026-12-21T02:11:15",
+      "first_seen_at": "2026-12-21T21:44:23.193111",
+      "last_seen_at": "2026-12-21T21:45:28.737400"
+    },
+    {
+      "id": 1219277,
+      "title": "校招-整车NVH仿真高级工程师(J18631)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=60928c34-af84-486f-8a9f-181cd16a6614",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车设计",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "声学",
+        "力学类",
+        "机械类",
+        "车辆工程"
+      ],
+      "graduation_requirement": "校招-整车NVH仿真高级工程师(J18631)",
+      "major_requirement": "博士研究生，振动噪声控制/机械/车辆/力学/声学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "NVH 第一性原理与“源—路径—响应”机理",
+        "模态理论",
+        "结构动力学",
+        "机械振动",
+        "信号分析",
+        "有限元",
+        "声学理论",
+        "模态、振动响应、动力学、声学及多物理场耦合仿真能力",
+        "振动噪声测试原理",
+        "载荷识别",
+        "载荷谱分析",
+        "传递路径分析（TPA）",
+        "贡献量分析"
+      ],
+      "posted_at": "2026-12-21T01:08:52",
+      "first_seen_at": "2026-12-21T21:44:23.193111",
+      "last_seen_at": "2026-12-21T21:45:46.433849"
+    },
+    {
+      "id": 1219278,
+      "title": "校招-整车NVH性能高级工程师(J18621)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=bae2cb46-6906-4c03-9ca9-5a7e076c41e6",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": null,
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "声学",
+        "车辆工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "博士研究生，声学/人因工程/车辆工程/音乐声学/听觉感知（NVH方向）等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "NVH及人因测试相关设备",
+        "声强/声压采集系统",
+        "振动加速度传感器",
+        "人工头",
+        "声品质分析软件（LMS/Head Artemis/BK 等）",
+        "数据分析工具（SPSS/Python/MATLAB）",
+        "声振数据、主观评价数据、统计分析与关联建模",
+        "将人因专业结论转化为可执行的技术要求",
+        "将技术语言转化为用户可感知的体验价值",
+        "英语能力良好"
+      ],
+      "posted_at": "2026-12-21T01:07:10",
+      "first_seen_at": "2026-12-21T21:44:23.193111",
+      "last_seen_at": "2026-12-21T21:45:29.412992"
+    },
+    {
+      "id": 1209272,
+      "title": "校招-四川普西智能装备有限公司-设计工程师A000I4",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822642996496",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "底盘工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CAD、CATIA等专业制图软件",
+        "office办公软件"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-21T19:23:11.992759"
+    },
+    {
+      "id": 1209254,
+      "title": "校招-成都普什汽车模具有限公司（普翼）-工艺工程师A000I1",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822642799888",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车工艺工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-成都普什汽车模具有限公司（普翼）-工艺工程师A000I1",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "相关应用软件",
+        "工程逻辑思维能力",
+        "本领域核心技术原理与行业前沿技术动态",
+        "技术研究",
+        "方案设计",
+        "技术攻关",
+        "系统设计能力",
+        "技术方案撰写",
+        "技术文档编制",
+        "技术可行性分析",
+        "技术风险评估"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-21T19:23:11.992759"
+    },
     {
       "id": 1206794,
       "title": "校招-HIL测试工程师",
@@ -67,7 +381,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-20T19:23:28.822119"
+      "last_seen_at": "2026-12-21T19:25:53.788759"
     },
     {
       "id": 1205228,
@@ -122,7 +436,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1203102,
@@ -179,7 +493,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1205691,
@@ -236,7 +550,7 @@
       ],
       "posted_at": "2026-12-10T12:08:37",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1205697,
@@ -293,64 +607,7 @@
       ],
       "posted_at": "2026-12-10T10:59:18",
       "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
-    },
-    {
-      "id": 1205701,
-      "title": "校招-冲/焊/涂/总工艺助理工程师(J18270)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=7640095b-6a59-426e-8e5d-1204163a13ea",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "化学类",
-        "车辆工程"
-      ],
-      "graduation_requirement": "校招-冲/焊/涂/总工艺助理工程师(J18270)",
-      "major_requirement": "本科及以上学历，车辆工程、机械设计自动化、化学类、物理化学、应用化工类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "office办公软件",
-        "画图二维软件",
-        "表达沟通能力"
-      ],
-      "posted_at": "2026-12-10T10:53:43",
-      "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1203597,
@@ -407,7 +664,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1203595,
@@ -462,7 +719,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1203599,
@@ -520,7 +777,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1203598,
@@ -578,127 +835,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
-    },
-    {
-      "id": 1201290,
-      "title": "校招-工艺工程师（焊总）(J18600)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=8b5dddb2-186e-4fdd-b242-c7f0a171c006",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程"
-      ],
-      "graduation_requirement": "校招-工艺工程师（焊总）(J18600)",
-      "major_requirement": "本科及以上学历，机械/车辆工程等相关专业，具备良好的英文能力",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文能力",
-        "计算机办公软件",
-        "CAD",
-        "CATIA"
-      ],
-      "posted_at": "2026-12-09T08:45:42",
-      "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
-    },
-    {
-      "id": 1201292,
-      "title": "校招-涂装设备工程师(J18598)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=2363d464-62f1-4e24-8224-93d699c82388",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程",
-        "自动化",
-        "工业工程"
-      ],
-      "graduation_requirement": "本科及以上应届，车辆、机械、工业工程、自动化等相关专业；",
-      "major_requirement": "本科及以上应届，车辆、机械、工业工程、自动化等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "涂装、表面处理、涂料、机械等基础理论",
-        "Office",
-        "AutoCAD",
-        "CATIA",
-        "仿真软件",
-        "英文能力"
-      ],
-      "posted_at": "2026-12-09T08:42:57",
-      "first_seen_at": "2026-12-09T21:51:57.446374",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1201188,
@@ -757,7 +894,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1202322,
@@ -816,7 +953,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1193555,
@@ -882,7 +1019,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1192724,
@@ -939,7 +1076,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192723,
@@ -996,7 +1133,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1185181,
@@ -1060,7 +1197,7 @@
       ],
       "posted_at": "2026-12-02T04:03:32",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185272,
@@ -1114,7 +1251,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185212,
@@ -1165,7 +1302,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1185197,
@@ -1225,7 +1362,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1188730,
@@ -1293,7 +1430,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1179022,
@@ -1354,7 +1491,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179018,
@@ -1414,7 +1551,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179017,
@@ -1473,7 +1610,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1179014,
@@ -1533,7 +1670,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1177417,
@@ -1585,7 +1722,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-20T19:07:18.355047"
+      "last_seen_at": "2026-12-21T19:46:40.826524"
     },
     {
       "id": 1177416,
@@ -1637,7 +1774,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-20T19:07:18.355047"
+      "last_seen_at": "2026-12-21T19:46:40.826524"
     },
     {
       "id": 1172459,
@@ -1691,7 +1828,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:54:25.048071",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1171945,
@@ -1747,7 +1884,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1166804,
@@ -1801,7 +1938,7 @@
       ],
       "posted_at": "2026-11-24T09:38:20",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1166805,
@@ -1862,7 +1999,7 @@
       ],
       "posted_at": "2026-11-24T09:37:57",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
