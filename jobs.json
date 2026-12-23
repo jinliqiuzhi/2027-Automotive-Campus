@@ -1,7 +1,116 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221291,
+      "title": "校招-涂装工艺工程师(J18219)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=b3a9d9de-aea7-4f11-a63e-252f5d75f38b",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车工艺工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-涂装工艺工程师(J18219)",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T11:32:17",
+      "first_seen_at": "2026-12-22T21:36:23.388913",
+      "last_seen_at": "2026-12-22T21:37:05.316275"
+    },
+    {
+      "id": 1221293,
+      "title": "校招-总装工艺工程师(J18221)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=5ddcf9a6-5ebf-4034-b689-9203eb63ade5",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车工艺工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "机械设计制造及其自动化",
+        "车辆工程",
+        "机电技术教育",
+        "焊接技术与工程",
+        "自动化"
+      ],
+      "graduation_requirement": "校招-总装工艺工程师(J18221)",
+      "major_requirement": "本科及以上学历，车辆工程/机械/机电/自动化/焊接等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "二维、三维设计软件"
+      ],
+      "posted_at": "2026-12-22T10:45:10",
+      "first_seen_at": "2026-12-22T21:36:23.388913",
+      "last_seen_at": "2026-12-22T21:37:13.060682"
+    },
     {
       "id": 1219275,
       "title": "校招-传动系统工程师(J18104)",
@@ -68,7 +177,7 @@
       ],
       "posted_at": "2026-12-21T02:11:15",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-21T21:45:28.737400"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1219277,
@@ -137,7 +246,7 @@
       ],
       "posted_at": "2026-12-21T01:08:52",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-21T21:45:46.433849"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1219278,
@@ -201,7 +310,7 @@
       ],
       "posted_at": "2026-12-21T01:07:10",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-21T21:45:29.412992"
+      "last_seen_at": "2026-12-22T21:36:23.388913"
     },
     {
       "id": 1209272,
@@ -253,7 +362,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-21T19:23:11.992759"
+      "last_seen_at": "2026-12-22T19:23:14.021434"
     },
     {
       "id": 1209254,
@@ -314,14 +423,14 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-21T19:23:11.992759"
+      "last_seen_at": "2026-12-22T19:23:14.021434"
     },
     {
       "id": 1206794,
       "title": "校招-HIL测试工程师",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -381,14 +490,14 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1205228,
       "title": "新能源三电工艺工程师",
       "company": "北汽福田汽车股份有限公司",
       "brand": "北汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4zn2rr4eeiXl4owOq73JfT5j.png",
       "company_tags": [
         "listed"
       ],
@@ -436,14 +545,14 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1203102,
       "title": "2027届-机械设计外饰工程师-上海",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -493,121 +602,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
-    },
-    {
-      "id": 1205691,
-      "title": "校招-BOM工程师(J18611)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=908b18bd-e9e3-4126-a539-8a4935e74516",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车项目管理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械设计制造及其自动化",
-        "车辆工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "车辆工程、机械设计制造及其自动化等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语口语能力",
-        "汽车构造及车身/内外饰基本结构",
-        "整车开发及BOM"
-      ],
-      "posted_at": "2026-12-10T12:08:37",
-      "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
-    },
-    {
-      "id": 1205697,
-      "title": "校招-模具助理工程师(J18606)",
-      "company": "零跑汽车",
-      "brand": "零跑汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=50f429c8-1ced-4aaa-96f5-7b4a5b8d43b0",
-      "status": "open",
-      "cities": [
-        "金华"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "金华"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "材料成型及控制工程",
-        "车辆工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，车辆工程、机械设计自动化、材料成型相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AutoCAD",
-        "UG/CATIA等三维软件",
-        "表达沟通能力"
-      ],
-      "posted_at": "2026-12-10T10:59:18",
-      "first_seen_at": "2026-12-11T23:45:57.729870",
-      "last_seen_at": "2026-12-21T21:44:23.193111"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1203597,
@@ -664,7 +659,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1203595,
@@ -719,7 +714,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1203599,
@@ -777,7 +772,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1203598,
@@ -835,14 +830,14 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1201188,
       "title": "2027届-尺寸公差工程师-上海",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -894,14 +889,14 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1202322,
       "title": "【2027校招】研发-产品对标工程师",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -953,14 +948,14 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1193555,
       "title": "0-2年毕业生-电驱工艺工程师，装配",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -1019,14 +1014,14 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1192724,
       "title": "线束开发工程师",
       "company": "江苏永鼎股份有限公司",
       "brand": "江苏永鼎",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wzilH2qN8l14rxhj13c3pcY.png",
       "company_tags": [
         "listed"
       ],
@@ -1076,14 +1071,14 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1192723,
       "title": "线束工艺工程师",
       "company": "江苏永鼎股份有限公司",
       "brand": "江苏永鼎",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wzilH2qN8l14rxhj13c3pcY.png",
       "company_tags": [
         "listed"
       ],
@@ -1133,14 +1128,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1185181,
       "title": "铸造工艺技术员【2027博士招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -1197,14 +1192,14 @@
       ],
       "posted_at": "2026-12-02T04:03:32",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1185272,
       "title": "悬架开发员【2027博士招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -1251,14 +1246,14 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1185212,
       "title": "制动开发员【2027博士招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -1302,14 +1297,14 @@
       "skills": [],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1185197,
       "title": "固态电池单体设计员【2027博士招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -1362,14 +1357,14 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1188730,
       "title": "追光-整车多域集成",
       "company": "岚图汽车科技股份有限公司",
       "brand": "岚图汽车科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vAXs32KcPdR136Qk93uPc2E.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AINiR4bWFYW35c8wR3QD7m1.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1430,7 +1425,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1179022,
@@ -1491,7 +1486,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179018,
@@ -1551,7 +1546,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179017,
@@ -1610,7 +1605,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179014,
@@ -1670,14 +1665,14 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1177417,
       "title": "产品设计岗（柳州运力）",
       "company": "中国重汽集团柳州运力专用汽车有限公司",
       "brand": "中国重汽集团柳州运力专用汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
       "company_tags": [
         "listed"
       ],
@@ -1722,14 +1717,14 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-21T19:46:40.826524"
+      "last_seen_at": "2026-12-22T20:53:17.402138"
     },
     {
       "id": 1177416,
       "title": "产品技术工艺岗（柳州运力）",
       "company": "中国重汽集团柳州运力专用汽车有限公司",
       "brand": "中国重汽集团柳州运力专用汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
       "company_tags": [
         "listed"
       ],
@@ -1774,7 +1769,7 @@
       "skills": [],
       "posted_at": "2026-11-27T05:21:18",
       "first_seen_at": "2026-11-27T19:33:34.044269",
-      "last_seen_at": "2026-12-21T19:46:40.826524"
+      "last_seen_at": "2026-12-22T20:53:17.402138"
     },
     {
       "id": 1172459,
@@ -1828,7 +1823,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:54:25.048071",
-      "last_seen_at": "2026-12-21T19:23:25.100674"
+      "last_seen_at": "2026-12-22T19:23:26.833188"
     },
     {
       "id": 1171945,
@@ -1884,7 +1879,7 @@
       ],
       "posted_at": "2026-11-25T14:08:49",
       "first_seen_at": "2026-11-25T20:24:55.682197",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1166804,
@@ -1938,7 +1933,7 @@
       ],
       "posted_at": "2026-11-24T09:38:20",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1166805,
@@ -1999,7 +1994,7 @@
       ],
       "posted_at": "2026-11-24T09:37:57",
       "first_seen_at": "2026-11-24T19:00:19.550103",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     }
   ]
 }
