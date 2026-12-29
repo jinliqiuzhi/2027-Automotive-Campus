@@ -1,7 +1,201 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1228190,
+      "title": "2027届-开闭件工程师，前盖系统-上海",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/9b2e5147-43bf-45c8-94c7-75ee7c8982cb",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "车身工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "2027届-开闭件工程师，前盖系统-上海",
+      "major_requirement": "BS or MS in Mechanical Engineering or a related field (new graduates with FSAE experience encouraged to apply)",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Tolerance Analysis",
+        "DVP&R",
+        "CAE",
+        "DFM",
+        "DFMEA",
+        "PFMEA",
+        "3D modeling",
+        "CATIA V5/V6 or similar CAD tools",
+        "mechanics of materials",
+        "stamping",
+        "casting",
+        "design-for-manufacturing principles"
+      ],
+      "posted_at": "2026-12-28T06:49:25",
+      "first_seen_at": "2026-12-28T20:32:19.321264",
+      "last_seen_at": "2026-12-28T20:39:39.128880"
+    },
+    {
+      "id": 1228191,
+      "title": "2027届-车灯工程师-上海",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/8c84da58-8838-4809-9e51-c01307ac0401",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车零部件设计",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "2027届-车灯工程师-上海\nAs a Mechanical Design Engineer, Lighting Systems (New Graduate), you will work alongside experienced designers and engineers across the product journey — from industrial design and clay feasibility, through prototype, design release, and launch.",
+      "major_requirement": "BS or MS in Mechanical Engineering, Vehicle Engineering, Optical Engineering, Electrical Engineering or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "mechanical design",
+        "automotive",
+        "optics",
+        "lighting",
+        "engineering fundamentals",
+        "first-principles approach to packaging, structure, and materials",
+        "full-LED systems",
+        "light guides",
+        "light blades",
+        "Matrix",
+        "adaptive forward lighting",
+        "related optical concepts",
+        "plastic component design",
+        "GD&T",
+        "assembly",
+        "design for manufacturing",
+        "Fluent English"
+      ],
+      "posted_at": "2026-12-28T06:13:23",
+      "first_seen_at": "2026-12-28T20:32:19.321264",
+      "last_seen_at": "2026-12-28T20:39:39.893105"
+    },
+    {
+      "id": 1228229,
+      "title": "工艺工程师",
+      "company": "比亚迪",
+      "brand": "比亚迪",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2iz8PT1hjfpP4dosaB2XSxLX.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.byd.com/portal/pc#/social/socialPositionDetails?id=2137360369230823426",
+      "status": "open",
+      "cities": [
+        "温州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "温州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车工艺工程师",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "化学",
+        "机械类",
+        "材料成型及控制工程",
+        "材料类"
+      ],
+      "graduation_requirement": "应届本科生/大专2年以上相关工作经验",
+      "major_requirement": "电化学、化学、材料、机械等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届本科生/大专2年以上相关工作经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各种塑胶模具的结构和注塑工艺",
+        "产品所适用的标准和规程"
+      ],
+      "posted_at": "2026-12-28T01:29:56",
+      "first_seen_at": "2026-12-28T20:28:45.137267",
+      "last_seen_at": "2026-12-28T20:34:40.244941"
+    },
     {
       "id": 1225063,
       "title": "校招-焊装工艺工程师(J18636)",
@@ -55,7 +249,7 @@
       ],
       "posted_at": "2026-12-24T02:37:15",
       "first_seen_at": "2026-12-24T21:42:23.252893",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1224806,
@@ -109,7 +303,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-27T21:02:33.015997"
+      "last_seen_at": "2026-12-28T21:02:24.738194"
     },
     {
       "id": 1224805,
@@ -165,7 +359,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-27T21:02:33.015997"
+      "last_seen_at": "2026-12-28T21:02:24.738194"
     },
     {
       "id": 1224804,
@@ -219,7 +413,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-27T21:02:33.015997"
+      "last_seen_at": "2026-12-28T21:02:24.738194"
     },
     {
       "id": 1224811,
@@ -272,7 +466,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:16:17",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-27T21:02:33.015997"
+      "last_seen_at": "2026-12-28T21:02:24.738194"
     },
     {
       "id": 1223300,
@@ -334,7 +528,7 @@
       ],
       "posted_at": "2026-12-23T02:38:11",
       "first_seen_at": "2026-12-23T21:38:23.148005",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1221291,
@@ -384,7 +578,7 @@
       "skills": [],
       "posted_at": "2026-12-22T11:32:17",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1221293,
@@ -443,7 +637,7 @@
       ],
       "posted_at": "2026-12-22T10:45:10",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1219275,
@@ -511,7 +705,7 @@
       ],
       "posted_at": "2026-12-21T02:11:15",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1209272,
@@ -563,7 +757,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209254,
@@ -624,7 +818,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1206794,
@@ -691,7 +885,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-27T19:27:41.457544"
+      "last_seen_at": "2026-12-28T19:25:51.929785"
     },
     {
       "id": 1205228,
@@ -746,7 +940,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1203102,
@@ -803,14 +997,14 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1203597,
       "title": "试制试验(J13735)",
       "company": "北京现代汽车有限公司",
       "brand": "北京现代汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -860,14 +1054,14 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1203595,
       "title": "新车型开发管理(J13732)",
       "company": "北京现代汽车有限公司",
       "brand": "北京现代汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -915,14 +1109,14 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1203599,
       "title": "工艺工程师(J13738)",
       "company": "北京现代汽车有限公司",
       "brand": "北京现代汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -973,14 +1167,14 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1203598,
       "title": "整车现场工程师(J13736)",
       "company": "北京现代汽车有限公司",
       "brand": "北京现代汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1031,7 +1225,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1201188,
@@ -1090,7 +1284,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1202322,
@@ -1215,7 +1409,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1192724,
@@ -1272,7 +1466,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192723,
@@ -1329,7 +1523,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1185181,
@@ -1626,7 +1820,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     }
   ]
 }
