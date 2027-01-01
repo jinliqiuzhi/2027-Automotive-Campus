@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
     {
       "id": 1232114,
@@ -51,7 +51,145 @@
       ],
       "posted_at": "2026-12-30T06:38:27",
       "first_seen_at": "2026-12-30T20:27:17.552380",
-      "last_seen_at": "2026-12-30T20:29:20.143653"
+      "last_seen_at": "2026-12-31T20:44:43.842338"
+    },
+    {
+      "id": 1228340,
+      "title": "JMP-Electronic System Engineer (EM)",
+      "company": "Bosch (China) Investment Ltd.",
+      "brand": "Bosch  Investment Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/4e1dcb51-8052-4e14-86d0-b2019238aa8e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车电子工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "Outstanding academic background in domestic/overseas universities.\n毕业于国内外高校",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车系统开发方法论（V模型开发）",
+        "基于模型的系统工程（MBSE）及配套工具环境",
+        "系统架构搭建",
+        "组件级的架构拆解"
+      ],
+      "posted_at": "2026-12-28T07:48:43",
+      "first_seen_at": "2026-12-28T20:41:30.868673",
+      "last_seen_at": "2026-12-31T23:34:19.661699"
+    },
+    {
+      "id": 1227424,
+      "title": "JMP-Electronic System Engineer (EM)",
+      "company": "Bosch (China) Investment Ltd.",
+      "brand": "Bosch  Investment Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/4e1dcb51-8052-4e14-86d0-b2019238aa8e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车电子工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "Outstanding academic background in domestic/overseas universities.\n毕业于国内外高校",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车系统开发方法论（V 模型开发）",
+        "基于模型的系统工程（MBSE）及配套工具环境",
+        "系统架构搭建",
+        "组件级的架构拆解"
+      ],
+      "posted_at": "2026-12-28T07:48:43",
+      "first_seen_at": "2026-12-28T19:11:24.818749",
+      "last_seen_at": "2026-12-31T20:04:37.413269"
+    },
+    {
+      "id": 1227352,
+      "title": "JMP-Electronic System Engineer (EM)",
+      "company": "Bosch (China) Investment Ltd.",
+      "brand": "Bosch  Investment Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/142589#/job/4e1dcb51-8052-4e14-86d0-b2019238aa8e",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车电子工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "Outstanding academic background in domestic/overseas universities.\n毕业于国内外高校",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车系统开发方法论（V 模型开发）",
+        "基于模型的系统工程（MBSE）及配套工具环境",
+        "系统架构搭建",
+        "组件级的架构拆解"
+      ],
+      "posted_at": "2026-12-28T07:48:43",
+      "first_seen_at": "2026-12-28T19:10:22.494639",
+      "last_seen_at": "2026-12-31T20:07:51.185167"
     },
     {
       "id": 1228190,
@@ -117,7 +255,7 @@
       ],
       "posted_at": "2026-12-28T06:49:25",
       "first_seen_at": "2026-12-28T20:32:19.321264",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1228191,
@@ -188,7 +326,7 @@
       ],
       "posted_at": "2026-12-28T06:13:23",
       "first_seen_at": "2026-12-28T20:32:19.321264",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1228229,
@@ -300,7 +438,7 @@
       ],
       "posted_at": "2026-12-24T02:37:15",
       "first_seen_at": "2026-12-24T21:42:23.252893",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1224806,
@@ -354,7 +492,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
+      "last_seen_at": "2026-12-31T20:41:01.626028"
     },
     {
       "id": 1224805,
@@ -410,7 +548,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
+      "last_seen_at": "2026-12-31T20:41:01.626028"
     },
     {
       "id": 1224804,
@@ -464,60 +602,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
-    },
-    {
-      "id": 1224811,
-      "title": "工艺研发类",
-      "company": "中国重汽",
-      "brand": "中国重汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.sinotruk.com:8009#/schoolRecruit/item/2135982876947251201",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程",
-        "电气类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "车辆类、机械类、自动化控制类、电气类等",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-23T22:16:17",
-      "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
+      "last_seen_at": "2026-12-31T20:41:01.626028"
     },
     {
       "id": 1223300,
@@ -579,7 +664,7 @@
       ],
       "posted_at": "2026-12-23T02:38:11",
       "first_seen_at": "2026-12-23T21:38:23.148005",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1221291,
@@ -629,7 +714,7 @@
       "skills": [],
       "posted_at": "2026-12-22T11:32:17",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1221293,
@@ -688,7 +773,7 @@
       ],
       "posted_at": "2026-12-22T10:45:10",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1219275,
@@ -756,7 +841,7 @@
       ],
       "posted_at": "2026-12-21T02:11:15",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-30T21:24:22.213254"
+      "last_seen_at": "2026-12-31T21:46:23.021438"
     },
     {
       "id": 1209272,
@@ -808,7 +893,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1209254,
@@ -869,7 +954,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1206794,
@@ -936,7 +1021,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-30T19:27:55.749873"
+      "last_seen_at": "2026-12-31T19:28:17.213695"
     },
     {
       "id": 1205228,
@@ -991,7 +1076,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1203102,
@@ -1048,7 +1133,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1203597,
@@ -1105,7 +1190,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1203595,
@@ -1160,7 +1245,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1203599,
@@ -1218,7 +1303,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1203598,
@@ -1276,7 +1361,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1201188,
@@ -1335,7 +1420,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1202322,
@@ -1394,7 +1479,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
+      "last_seen_at": "2026-12-31T20:00:43.249023"
     },
     {
       "id": 1193555,
@@ -1460,7 +1545,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1192724,
@@ -1517,7 +1602,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1192723,
@@ -1574,236 +1659,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1185181,
-      "title": "铸造工艺技术员【2027博士招聘】",
-      "company": "中国一汽",
-      "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f989a61ebd57a0a6c82a8&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "机械设计制造及其自动化"
-      ],
-      "graduation_requirement": "铸造工艺技术员【2027博士招聘】",
-      "major_requirement": "全日制铸造工艺、材料成型与控制，机械设计制造等相关专业博士学历。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "铸造专业知识",
-        "机械加工知识",
-        "零件的铸造工艺设计",
-        "工装设计",
-        "铸造设备知识",
-        "相关的技术标准及工作程序",
-        "新产品开发的APQP、PPAP等流程",
-        "PFAEA和MSA等相关方面知识",
-        "铸造模具、设备相关经验技术"
-      ],
-      "posted_at": "2026-12-02T04:03:32",
-      "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
-    },
-    {
-      "id": 1185272,
-      "title": "悬架开发员【2027博士招聘】",
-      "company": "中国一汽",
-      "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f7b0858795091329a3fe6&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "底盘工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "悬架开发员【2027博士招聘】\n博士学历毕业生：对口相关专业学习经历，按期取得毕业证、学位证",
-      "major_requirement": "对口相关专业学习经历",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "问题解决能力",
-        "沟通能力"
-      ],
-      "posted_at": "2026-12-02T01:57:25",
-      "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
-    },
-    {
-      "id": 1185212,
-      "title": "制动开发员【2027博士招聘】",
-      "company": "中国一汽",
-      "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f7b0761ebd57a0a6c6eb4&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "底盘工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "制动开发员【2027博士招聘】\n博士学历应届毕业生：对口相关专业学习经历，按期取得毕业证、学位证",
-      "major_requirement": "对口相关专业学习经历",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:57:25",
-      "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
-    },
-    {
-      "id": 1185197,
-      "title": "固态电池单体设计员【2027博士招聘】",
-      "company": "中国一汽",
-      "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f7b0658795091329a3fe4&recruitType=1",
-      "status": "open",
-      "cities": [
-        "长春"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "吉林",
-          "city": "长春"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "动力系统工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "化学",
-        "材料类",
-        "新能源材料与器件"
-      ],
-      "graduation_requirement": "固态电池单体设计员【2027博士招聘】\n博士学历的应届毕业生\n按规定学制如期取得毕业证和学位证书，且英语通过国家六级",
-      "major_requirement": "电化学、新能源材料与器件、化学、材料等相关专业\n专业对口，在校期间表现良好，无处分",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "电化学或材料学背景",
-        "固态电池基本原理、制作方法及使用条件",
-        "新能源汽车相关基础知识",
-        "英语通过国家六级"
-      ],
-      "posted_at": "2026-12-02T01:57:25",
-      "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     }
   ]
 }
