@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "from": "2026-12-03",
+  "updated": "2027-01-02",
+  "from": "2026-12-04",
   "jobs": [
     {
       "id": 1232114,
@@ -51,7 +51,7 @@
       ],
       "posted_at": "2026-12-30T06:38:27",
       "first_seen_at": "2026-12-30T20:27:17.552380",
-      "last_seen_at": "2026-12-31T20:44:43.842338"
+      "last_seen_at": "2027-01-01T20:46:50.028910"
     },
     {
       "id": 1228340,
@@ -97,7 +97,7 @@
       ],
       "posted_at": "2026-12-28T07:48:43",
       "first_seen_at": "2026-12-28T20:41:30.868673",
-      "last_seen_at": "2026-12-31T23:34:19.661699"
+      "last_seen_at": "2027-01-01T20:47:23.146500"
     },
     {
       "id": 1227424,
@@ -143,7 +143,7 @@
       ],
       "posted_at": "2026-12-28T07:48:43",
       "first_seen_at": "2026-12-28T19:11:24.818749",
-      "last_seen_at": "2026-12-31T20:04:37.413269"
+      "last_seen_at": "2027-01-01T19:16:04.857085"
     },
     {
       "id": 1227352,
@@ -189,7 +189,7 @@
       ],
       "posted_at": "2026-12-28T07:48:43",
       "first_seen_at": "2026-12-28T19:10:22.494639",
-      "last_seen_at": "2026-12-31T20:07:51.185167"
+      "last_seen_at": "2027-01-01T19:14:17.880606"
     },
     {
       "id": 1228190,
@@ -255,7 +255,7 @@
       ],
       "posted_at": "2026-12-28T06:49:25",
       "first_seen_at": "2026-12-28T20:32:19.321264",
-      "last_seen_at": "2026-12-31T22:37:21.804890"
+      "last_seen_at": "2027-01-01T20:28:47.408323"
     },
     {
       "id": 1228191,
@@ -326,7 +326,7 @@
       ],
       "posted_at": "2026-12-28T06:13:23",
       "first_seen_at": "2026-12-28T20:32:19.321264",
-      "last_seen_at": "2026-12-31T22:37:21.804890"
+      "last_seen_at": "2027-01-01T20:28:47.408323"
     },
     {
       "id": 1228229,
@@ -438,7 +438,7 @@
       ],
       "posted_at": "2026-12-24T02:37:15",
       "first_seen_at": "2026-12-24T21:42:23.252893",
-      "last_seen_at": "2026-12-31T21:46:23.021438"
+      "last_seen_at": "2027-01-01T21:44:21.981122"
     },
     {
       "id": 1224806,
@@ -492,7 +492,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-31T20:41:01.626028"
+      "last_seen_at": "2027-01-01T20:52:23.809062"
     },
     {
       "id": 1224805,
@@ -548,7 +548,7 @@
       ],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-31T20:41:01.626028"
+      "last_seen_at": "2027-01-01T20:52:23.809062"
     },
     {
       "id": 1224804,
@@ -602,7 +602,60 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-31T20:41:01.626028"
+      "last_seen_at": "2027-01-01T20:52:23.809062"
+    },
+    {
+      "id": 1224811,
+      "title": "工艺研发类",
+      "company": "中国重汽",
+      "brand": "中国重汽",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://zhaopin.sinotruk.com:8009#/schoolRecruit/item/2138534633527693313",
+      "status": "open",
+      "cities": [
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "汽车研发/制造",
+      "category_l3": "汽车工艺工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程",
+        "电气类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "车辆类、机械类、自动化控制类、电气类等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-23T22:16:17",
+      "first_seen_at": "2026-12-24T20:58:21.713136",
+      "last_seen_at": "2027-01-01T20:52:23.809062"
     },
     {
       "id": 1223300,
@@ -664,7 +717,7 @@
       ],
       "posted_at": "2026-12-23T02:38:11",
       "first_seen_at": "2026-12-23T21:38:23.148005",
-      "last_seen_at": "2026-12-31T21:46:23.021438"
+      "last_seen_at": "2027-01-01T21:44:21.981122"
     },
     {
       "id": 1221291,
@@ -714,7 +767,7 @@
       "skills": [],
       "posted_at": "2026-12-22T11:32:17",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-31T21:46:23.021438"
+      "last_seen_at": "2027-01-01T21:44:21.981122"
     },
     {
       "id": 1221293,
@@ -773,7 +826,7 @@
       ],
       "posted_at": "2026-12-22T10:45:10",
       "first_seen_at": "2026-12-22T21:36:23.388913",
-      "last_seen_at": "2026-12-31T21:46:23.021438"
+      "last_seen_at": "2027-01-01T21:44:21.981122"
     },
     {
       "id": 1219275,
@@ -841,7 +894,7 @@
       ],
       "posted_at": "2026-12-21T02:11:15",
       "first_seen_at": "2026-12-21T21:44:23.193111",
-      "last_seen_at": "2026-12-31T21:46:23.021438"
+      "last_seen_at": "2027-01-01T21:44:21.981122"
     },
     {
       "id": 1209272,
@@ -893,7 +946,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-31T19:29:03.977277"
+      "last_seen_at": "2027-01-01T19:29:11.451397"
     },
     {
       "id": 1209254,
@@ -954,7 +1007,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-31T19:29:03.977277"
+      "last_seen_at": "2027-01-01T19:29:11.451397"
     },
     {
       "id": 1206794,
@@ -1021,7 +1074,7 @@
       ],
       "posted_at": "2026-12-14T02:39:16.668000",
       "first_seen_at": "2026-12-14T19:23:36.612594",
-      "last_seen_at": "2026-12-31T19:28:17.213695"
+      "last_seen_at": "2027-01-01T19:26:22.523113"
     },
     {
       "id": 1205228,
@@ -1076,7 +1129,7 @@
       ],
       "posted_at": "2026-12-11T02:12:06",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-31T20:28:53.725168"
+      "last_seen_at": "2027-01-01T20:23:11.663912"
     },
     {
       "id": 1203102,
@@ -1133,7 +1186,7 @@
       ],
       "posted_at": "2026-12-10T13:36:27",
       "first_seen_at": "2026-12-11T04:52:04.017497",
-      "last_seen_at": "2026-12-31T22:37:21.804890"
+      "last_seen_at": "2027-01-01T20:28:47.408323"
     },
     {
       "id": 1203597,
@@ -1190,7 +1243,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-31T19:47:41.166414"
+      "last_seen_at": "2027-01-01T20:42:52.195022"
     },
     {
       "id": 1203595,
@@ -1245,7 +1298,7 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-31T19:47:41.166414"
+      "last_seen_at": "2027-01-01T20:42:52.195022"
     },
     {
       "id": 1203599,
@@ -1303,7 +1356,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-31T19:47:41.166414"
+      "last_seen_at": "2027-01-01T20:42:52.195022"
     },
     {
       "id": 1203598,
@@ -1361,7 +1414,7 @@
       ],
       "posted_at": "2026-12-10T06:15:29",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-31T19:47:41.166414"
+      "last_seen_at": "2027-01-01T20:42:52.195022"
     },
     {
       "id": 1201188,
@@ -1420,7 +1473,7 @@
       ],
       "posted_at": "2026-12-09T01:50:48",
       "first_seen_at": "2026-12-09T21:33:57.892507",
-      "last_seen_at": "2026-12-31T22:37:21.804890"
+      "last_seen_at": "2027-01-01T20:28:47.408323"
     },
     {
       "id": 1202322,
@@ -1479,7 +1532,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:12:16",
       "first_seen_at": "2026-12-10T20:10:25.983125",
-      "last_seen_at": "2026-12-31T20:00:43.249023"
+      "last_seen_at": "2027-01-01T19:33:55.236445"
     },
     {
       "id": 1193555,
@@ -1545,7 +1598,7 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-31T22:37:21.804890"
+      "last_seen_at": "2027-01-01T20:28:47.408323"
     },
     {
       "id": 1192724,
@@ -1602,64 +1655,7 @@
       ],
       "posted_at": "2026-12-04T05:16:04",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-31T20:28:53.725168"
-    },
-    {
-      "id": 1192723,
-      "title": "线束工艺工程师",
-      "company": "江苏永鼎股份有限公司",
-      "brand": "江苏永鼎",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wzilH2qN8l14rxhj13c3pcY.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229930795018490616",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "汽车研发/制造",
-      "category_l3": "汽车工艺工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "机械工程",
-        "机械设计制造及其自动化",
-        "车辆工程",
-        "自动化"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "车辆工程、机械工程、机械设计、电气工程、自动化等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9000,
-      "salary_max": 18000,
-      "skills": [
-        "Office 办公套件"
-      ],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-31T20:28:53.725168"
+      "last_seen_at": "2027-01-01T20:23:11.663912"
     }
   ]
 }
